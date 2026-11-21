@@ -12,9 +12,9 @@ description: >
 
 # Saturn Engine Alpha 0.1.3 Released 🎉
 
-Last Updated: 27 September 2024
-
 Today, I have released an update for Saturn.
+
+<!-- more -->
 
 Changes:
 

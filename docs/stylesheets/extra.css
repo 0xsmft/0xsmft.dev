@@ -1,0 +1,55 @@
+[data-md-color-scheme="default"][data-md-color-primary] {
+  --md-typeset-a-color: #d84315;
+}
+[data-md-color-scheme="slate"][data-md-color-primary] {
+  --md-typeset-a-color: #ff8a65;
+}
+
+/* Home page hero */
+.hero {
+  text-align: center;
+  padding: 2.5rem 0 1rem;
+}
+.hero-avatar {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px var(--md-accent-fg-color--transparent);
+}
+.md-typeset .hero h1 {
+  margin: 1rem 0 0.4rem;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+.md-typeset .hero .tagline {
+  max-width: 34rem;
+  margin: 0 auto 1.6rem;
+  font-size: 1.05rem;
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .hero .md-button {
+  margin: 0.3rem;
+}
+
+/* GPG key status badges */
+.key-status {
+  display: inline-block;
+  padding: 0.15em 0.75em;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.key-status--valid {
+  color: #2e7d32;
+  background: rgba(46, 125, 50, 0.12);
+}
+[data-md-color-scheme="slate"] .key-status--valid {
+  color: #81c784;
+  background: rgba(129, 199, 132, 0.15);
+}
+.key-status--expired {
+  color: var(--md-default-fg-color--light);
+  background: var(--md-default-fg-color--lightest);
+}

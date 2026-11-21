@@ -12,12 +12,12 @@ description: >
 
 # Camera Shake
 
-Last update: Nov. 9 2026
-
 ## Motivation
 
 One of the best effects in a game that helps add another level of realism is the simple camera shake. Whenever it comes to a camera shake I always think about one series of games and that is Rockstar Games' Grand Theft Auto. Even prior to GTA 5, Rockstar Games used the camera shake effect, in the first 3D game in the Grand Theft Auto series (GTA3) there is camera shake whenever an explosion happens. I remember this being one of the first effects that made any game feel more realistic.
 
+
+<!-- more -->
 
 ## General Idea
 

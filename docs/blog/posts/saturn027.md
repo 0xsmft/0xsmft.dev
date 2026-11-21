@@ -12,11 +12,11 @@ description: >
 
 # Saturn Engine Alpha 0.2.7 Released 🎉
 
-Last Updated: 27 September 2026
-
 Today, I have released an update for Saturn.
 
 See you next year for **first** normal release of Saturn!
+
+<!-- more -->
 
 Changes:
 

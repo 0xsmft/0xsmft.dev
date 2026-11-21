@@ -1,13 +1,59 @@
+---
+hide:
+  - navigation
+---
+
 # Work
 
-[Saturn-Engine](https://github.com/0xsmft/Saturn-Engine) is my biggest project yet, it is a cross-platform 3D game engine. More information can be found at the [documentation website](https://docs.0xsmft.dev)
+<div class="grid cards" markdown>
 
-[Geno-IDE](https://github.com/Geno-IDE/Geno), an IDE written in C++ and rendered entirely in ImGui, my role in this IDE was to help add Linux support for building projects in the IDE, I helped add the borderless window in Linux as well, I also added many small features that helped the general workflow for users.
+-   :material-orbit:{ .lg .middle } __Saturn Engine__
 
-[picokernel](https://github.com/0xsmft/picokernel), my very small C++ kernel.
+    ---
 
-[premake-action](https://github.com/0xsmft/premake-action), my custom GitHub CI action helper application to download premake5.
+    My biggest project yet: a cross-platform 3D game engine.
 
-[CrashCatch](https://github.com/keithpotz/CrashCatch), a cross platform, single-header crash reporting library, I helped add macOS support.
+    [:octicons-arrow-right-24: GitHub](https://github.com/0xsmft/Saturn-Engine) ·
+    [Documentation](https://docs.0xsmft.dev)
 
-[RandomIdeas](https://github.com/0xsmft/RandomIdeas), my general purpose repo for any ideas I have in programming.
+-   :material-code-braces:{ .lg .middle } __Geno IDE__
+
+    ---
+
+    An IDE written in C++ and rendered entirely in ImGui. I helped add Linux support for building projects in the IDE and the borderless window on Linux, plus many small features that improved the general workflow for users.
+
+    [:octicons-arrow-right-24: GitHub](https://github.com/Geno-IDE/Geno)
+
+-   :material-chip:{ .lg .middle } __picokernel__
+
+    ---
+
+    My very small C++ kernel.
+
+    [:octicons-arrow-right-24: GitHub](https://github.com/0xsmft/picokernel)
+
+-   :octicons-workflow-24:{ .lg .middle } __premake-action__
+
+    ---
+
+    My custom GitHub CI action helper application to download premake5.
+
+    [:octicons-arrow-right-24: GitHub](https://github.com/0xsmft/premake-action)
+
+-   :material-bug-outline:{ .lg .middle } __CrashCatch__
+
+    ---
+
+    A cross-platform, single-header crash reporting library. I helped add macOS support.
+
+    [:octicons-arrow-right-24: GitHub](https://github.com/keithpotz/CrashCatch)
+
+-   :material-lightbulb-outline:{ .lg .middle } __RandomIdeas__
+
+    ---
+
+    My general purpose repo for any ideas I have in programming.
+
+    [:octicons-arrow-right-24: GitHub](https://github.com/0xsmft/RandomIdeas)
+
+</div>

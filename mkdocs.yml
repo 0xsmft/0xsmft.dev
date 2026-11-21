@@ -3,12 +3,37 @@ site_name: 0xsmft
 # whereas the UBID style i.e. X99(x)XX is the website version, so any changes to the websites properties
 # such as a new plugin should change this value (only changing the incerment not the full UBID)
 # A deleted/new page should modify both and in such a case a new UBID would need to be created.
-copyright: Copyright &copy 2026 0xsmft. Website version A57fOS, generator MkDocs, ext. Material for MkDocs
+copyright: Copyright &copy 2026 0xsmft. Website version A60aOS, generator MkDocs, ext. Material for MkDocs
 theme:
   name: material
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
   icon:
     repo: fontawesome/brands/github
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    # Follows the visitor's OS setting on first visit, then the toggle remembers their choice.
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
   features:
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.instant
+    - navigation.top
     - navigation.footer
     - navigation.sections
     - navigation.expand
@@ -21,9 +46,13 @@ extra:
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/0xsmft
-    - icon: fontawesome/brands/github
+      name: GitHub
+    - icon: fontawesome/solid/code
       link: https://github.com/0xsmft/0xsmft.dev
+      name: Website source
   generator: false
+extra_css:
+  - stylesheets/extra.css
 plugins:
   - awesome-nav
   - search
@@ -32,6 +61,14 @@ markdown_extensions:
   - admonition
   - attr_list
   - md_in_html
+  - toc:
+      permalink: true
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences

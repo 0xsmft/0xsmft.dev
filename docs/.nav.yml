@@ -1,0 +1,6 @@
+nav:
+  - Home: index.md
+  - work.md
+  - Blog: blog
+  - GPG Keys: cryptography
+  - contact.md
