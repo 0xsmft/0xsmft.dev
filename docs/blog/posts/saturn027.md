@@ -14,7 +14,7 @@ description: >
 
 Today, I have released an update for Saturn.
 
-See you next year for **first** normal release of Saturn!
+Next year will be Saturn's **first** normal release! 
 
 <!-- more -->
 

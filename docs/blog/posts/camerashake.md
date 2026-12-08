@@ -7,7 +7,7 @@ authors:
   - 0xsmft
 slug: gp_camera_shake
 description: >
-  Camera shake maths and implmentation.
+  Camera shake maths and implementation.
 ---
 
 # Camera Shake
@@ -86,4 +86,4 @@ Many thanks to this [Bevy example](https://bevy.org/examples/camera/2d-screen-sh
 
 ## Extra
 
-My implementation in full can be found [here](https://github.com/0xsmft/Saturn-Engine/blob/vulkan/Saturn/src/Saturn/CameraShake/CameraShakeInstance.cpp).
+My implementation in full can be found [here](https://github.com/0xsmft/Saturn-Engine/blob/vulkan/Saturn/src/Saturn/GameFramework/CameraShake/CameraShakeInstance.cpp).
