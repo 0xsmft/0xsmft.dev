@@ -14,9 +14,11 @@ description: >
 
 On the twelfth day of Christmas, my true love sent to me:
 
-- Five Saturn Engine release candidate.
+- Five Saturn Engine release candidates.
 
 <!-- more -->
+
+Changes:
 
 - Fix dropped double clicks in Alura
 - Fix crashing when attempting to clean a project in SBT
