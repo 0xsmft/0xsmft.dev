@@ -12,11 +12,14 @@ description: >
 
 # Saturn Engine Release 1.0.0 RC 5 is ready
 
-Today, I have released a release candidate for the 1.0.0 update.
+On the twelfth day of Christmas, my true love sent to me:
+
+- Five Saturn Engine release candidate.
 
 <!-- more -->
 
 - Fix dropped double clicks in Alura
+- Fix crashing when attempting to clean a project in SBT
 
 RC Commit ID: [09dbf9caaad8fe51c8f6c7a0ca3a84c0f581e07a](https://github.com/0xsmft/Saturn-Engine/commit/09dbf9caaad8fe51c8f6c7a0ca3a84c0f581e07a) (12/12/2026)
 
