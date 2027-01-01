@@ -36,7 +36,7 @@ New features:
 - Root motion (Animation)
 - Endless grid
 - Better include tracking in the build tool
-- Preformace fixes
+- Performance fixes
 - Stability fixes
 - Publisher property in project settings
 
